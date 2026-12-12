@@ -1,0 +1,19 @@
+{
+  "name": "Agentic Verilog (OSS CAD Suite)",
+  "build": { "dockerfile": "Dockerfile" },
+  "hostRequirements": { "cpus": 2 },
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "GitHub.copilot-chat",
+        "mshr-h.veriloghdl",
+        "surfer-project.surfer"
+      ],
+      "settings": {
+        "verilog.linting.linter": "verilator",
+        "files.eol": "\n"
+      }
+    }
+  },
+  "postCreateCommand": "make check"
+}
